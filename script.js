@@ -3,11 +3,11 @@ class Animal {
 	constructor(species){
 		this.species=species;
 }
-	getter(){
-		return species
+	get species(){
+		return species;
 }
 	makeSound(){
-		console.log(`The ${species} make sound`);
+		console.log(`The ${this.species} make sound`);
 }
 }
 
