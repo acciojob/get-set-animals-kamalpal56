@@ -4,7 +4,7 @@ class Animal {
 		this.species=species;
 }
 	get species(){
-		return species;
+		return this.species;
 }
 	makeSound(){
 		console.log(`The ${this.species} make sound`);
